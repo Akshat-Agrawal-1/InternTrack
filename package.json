@@ -1,0 +1,26 @@
+{
+  "name": "interntrack",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "test": "node --test backend/*.test.js shared/*.test.js",
+    "build": "vite build",
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "express": "4.22.3",
+    "lucide-react": "0.546.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "recharts": "^3.6.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.1"
+  },
+  "license": "MIT"
+}
